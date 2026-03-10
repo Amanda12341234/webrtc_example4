@@ -84,16 +84,16 @@
 
 ### Functional Requirements
 
-- **FR-001**: System MUST [specific capability, e.g., "allow users to create accounts"]
-- **FR-002**: System MUST [specific capability, e.g., "validate email addresses"]  
-- **FR-003**: Users MUST be able to [key interaction, e.g., "reset their password"]
-- **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
-- **FR-005**: System MUST [behavior, e.g., "log all security events"]
+> **憲章合規（原則 I & III）**：每條需求 MUST 引用 SRS 中的功能 ID，
+> 格式：`FR-<模組>-<編號>`（例：`FR-APP-1010`、`FR-TECH-2030`）。
 
-*Example of marking unclear requirements:*
+- **FR-[模組]-[編號]**: 系統 MUST [具體能力描述]
+- **FR-[模組]-[編號]**: 系統 MUST [具體能力描述]
+- **FR-[模組]-[編號]**: 使用者 MUST 能夠 [關鍵互動描述]
 
-- **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
-- **FR-007**: System MUST retain user data for [NEEDS CLARIFICATION: retention period not specified]
+*標記不明確需求的範例：*
+
+- **FR-[模組]-[編號]**: 系統 MUST [NEEDS CLARIFICATION: 未指定具體實作方式]
 
 ### Key Entities *(include if feature involves data)*
 

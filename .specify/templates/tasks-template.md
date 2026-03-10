@@ -249,3 +249,18 @@ With multiple developers:
 - Commit after each task or logical group
 - Stop at any checkpoint to validate story independently
 - Avoid: vague tasks, same file conflicts, cross-story dependencies that break independence
+
+## 憲章合規備忘（Constitution Compliance）
+
+> 依據 `.specify/memory/constitution.md` 原則 I–V：
+
+- **原則 I（雙軌並行）**：測試任務 MUST 先於實作任務，
+  且描述 MUST 包含 FR 功能 ID，例：
+  `test('FR-APP-1010: 首次登入應強制導向密碼重設', ...)`。
+- **原則 II（瀏覽器實機驗證）**：涉及 PWA/Web UI 的 User Story MUST
+  包含「瀏覽器實機驗證」任務項目（Loading、全螢幕、PWA 載體、斷線遮罩）。
+- **原則 III（追蹤合規）**：每個 Commit 訊息 MUST 包含 FR 功能 ID，
+  例：`feat(FR-TECH-2030): 實作遠端標註 WebSocket 座標同步`。
+- **原則 IV（資安）**：涉及個資欄位的任務 MUST 包含 AES-256 加密實作步驟。
+- **原則 V（架構）**：所有檔案路徑 MUST 符合 SRS 第 5 章資料夾結構規範。
+- **品質門檻**：Phase N Polish 必須包含覆蓋率檢查任務，確保 ≥ 80%。

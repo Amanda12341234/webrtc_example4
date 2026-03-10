@@ -31,7 +31,18 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+依據 `.specify/memory/constitution.md`，每個功能計劃 MUST 驗證以下關卡：
+
+- [ ] **原則 I（雙軌並行）**：本功能已對應至 SRS 中的 FR 功能 ID，且驗收
+  場景（ATDD）已定義。
+- [ ] **原則 II（瀏覽器實機驗證）**：若涉及 PWA/Web UI，已列出實機驗證
+  清單（Loading、全螢幕、PWA 載體、斷線遮罩）。
+- [ ] **原則 III（追蹤合規）**：Commit 與測試描述格式包含 FR 功能 ID。
+- [ ] **原則 IV（資安）**：若涉及個資欄位，已規劃 AES-256 加密；
+  若為 API，已規劃 JWT 驗證。
+- [ ] **原則 V（架構）**：資料夾結構符合 SRS 第 5 章規範，未自行新增
+  頂層目錄。
+- [ ] **品質門檻**：Service/Repository/Model 行覆蓋率目標 ≥ 80%。
 
 ## Project Structure
 
